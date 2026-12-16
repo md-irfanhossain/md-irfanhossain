@@ -1,7 +1,7 @@
 # Md Irfan Hossain
 
 **Computer Science Student · Defensive Cybersecurity · London, UK**  
-University of Greenwich
+University of Greenwich · [LinkedIn](https://www.linkedin.com/in/md-irfanhossain/)
 
 I'm a Computer Science student interested in how organisations detect security incidents, investigate suspicious activity and manage cyber risk.
 
